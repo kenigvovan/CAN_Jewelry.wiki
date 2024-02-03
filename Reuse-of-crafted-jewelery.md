@@ -1,0 +1,1 @@
+Now only some vanila jewelery can be break back into metal bits, copper and bronze armlet/bracelets.
