@@ -1,4 +1,4 @@
-Rough gems can be obtain by breaking rocks or panning ores.
+Rough gems can be obtain by breaking rocks or [panning](https://github.com/kenigvovan/canjewelry_7/wiki/Pan) ores.
 
 Types of gems and bonuses they give (with default values in config, active can be seen ingame in gem item info):
 * diamond - movement speed 2%, 4%, 8%
