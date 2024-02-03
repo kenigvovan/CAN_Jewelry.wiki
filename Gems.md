@@ -20,4 +20,4 @@ Types of gems and bonuses they give (with default values in config, active can b
 <img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/be6dd28f-d595-4276-b195-69d69fc4a355.png"  width="600" height="300">
 </details>
 
-To see which type of gem can be encrusted into tool/weapon/armor you can place it into jeweler's table and check info window.
+To see which type of gem can be encrusted into the tool/weapon/armor you can place it into jeweler's table and check info window.
