@@ -1,7 +1,6 @@
-Rough gems are drop from different type of rocks and ores.
-It is the only way now to get them (additional way is in progress).
+Rough gems can be obtain by breaking rocks or panning ores.
 
-Types of gems and bonuses they give (with default values in config):
+Types of gems and bonuses they give (with default values in config, active can be seen ingame in gem item info):
 * diamond - movement speed 2%, 4%, 8%
 * emerald - add. health 1, 2, 4
 * corundum - digging speed 3%, 6%, 9%
@@ -21,9 +20,4 @@ Types of gems and bonuses they give (with default values in config):
 <img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/be6dd28f-d595-4276-b195-69d69fc4a355.png"  width="600" height="300">
 </details>
 
-You can insert into the sockets on the 
-* armor: diamond, emerald, lapis lazuli, malachite, olivine, uranit
-* pickaxe: corundum or quartz
-* knives: malachite
-* melee weapons: fluorite
-This info is also shown in jeweler's table GUI, when you place item in the left slot.
+To see which type of gem can be encrusted into tool/weapon/armor you can place it into jeweler's table and check info window.
