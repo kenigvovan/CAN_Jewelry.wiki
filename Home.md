@@ -1,0 +1,1 @@
+The game itself already has few gems in it (but it's not enough for collections=) and except for collecting or selling to merchants there are no usage for them now. Mod adds list of rough gems which can be processed into cut ones, which can be encrusted to selected by config tools/armor/weapons to obtain buff - from extra hp point to wild crop drop rates.
