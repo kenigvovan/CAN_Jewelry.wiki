@@ -27,17 +27,19 @@ added new values
 "swordz:zweihander-iron-*" are wildcard for all iron zweihanders (different grips are available in the mod)
 if you would want to specify for example that iron zweihander with steel guard would be
 
+```
 "swordz:zweihander-iron-steel-*": [
       3,
       3
     ],
+```
 
 The second value [3, 3] states how many socket slots it will have and their tiers - here two slots with max steel sockets (3 tier)
 
 Now available gem buff need to be connected to ^^ added items in "buffNameToPossibleItem", it is not quite well-thought-out
 mechanism - just take part of item code and add to list.
 In this case fluorite had this list:
-
+```
  "fluorite": [
   "halberd",
   "mace",
@@ -56,12 +58,13 @@ In this case fluorite had this list:
   "shammer",
   "hamb"
 ]
-
+```
 so it already had zweihander and using it as wildcard and will let you encrust fluorite.
 
 Now the same for "atgeir"
 
 same logic for 
+```
  "swordz:atgeir-iron": [
    3,
    3
@@ -75,9 +78,10 @@ same logic for
    3,
    3
  ]
-
+```
 
 but now adding "atgeir" to "fluorite" as well in "buffNameToPossibleItem"
+```
 "fluorite": [
       "halberd",
       "mace",
@@ -96,4 +100,4 @@ but now adding "atgeir" to "fluorite" as well in "buffNameToPossibleItem"
       "shammer",
       "hamb",
       "atgeir"
-    ],
+    ]```
