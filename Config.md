@@ -100,4 +100,5 @@ but now adding "atgeir" to "fluorite" as well in "buffNameToPossibleItem"
       "shammer",
       "hamb",
       "atgeir"
-    ]```
+    ]
+```
