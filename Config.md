@@ -37,6 +37,7 @@ The second value [3, 3] states how many socket slots it will have and their tier
 Now available gem buff need to be connected to ^^ added items in "buffNameToPossibleItem", it is not quite well-thought-out
 mechanism - just take part of item code and add to list.
 In this case fluorite had this list:
+
  "fluorite": [
   "halberd",
   "mace",
