@@ -15,7 +15,8 @@ For work grinder needs mechanical power.
 <img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/47f03a54-7c30-4eba-9b34-03ae77d436aa.png"  width="600" height="300">
 </details> 
 
-With Right click + Ctrl on block you open block's GUI and place layer you need.
+With right click + CTRL and grind layer in your hand you can place grind layer on grinder or take it back/replace with a different layer.<br>
+[OLD VERSION!!!!!!(before 0.2.27) - With Right click + Ctrl on block you open block's GUI and place layer you need.]
 After that take one of the rough gems you found, place in active slot and hold Right click
 <details> 
 <summary>rought -> processed</summary>
